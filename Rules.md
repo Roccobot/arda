@@ -1,6 +1,6 @@
 # Rules.md: le regole di arda sono archiviate in `tools`
 
-> **Cos'è questo file.** Un rimando: il sito è concluso e dal 2026-12-12 le regole di questo
+> **Cos'è questo file.** Un rimando: il sito è concluso e le regole di questo
 > progetto sono una copia di riserva fuori da One AI Memory (OAM), in `archive/projects/Arda/Rules.md`
 > del repo `Roccobot/tools` (privato). Qui restano i titoli delle sezioni, perché i rimandi
 > `Rules.md § '...'` di codice e documenti trovino ancora la loro sezione. Il file archiviato si
@@ -44,11 +44,11 @@ Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### ⚠️ Trappole
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### Decisioni dell'utente da non ridiscutere
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ## 📲 App installabile (PWA)
 
@@ -80,15 +80,15 @@ Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### ⚠️ Trappole
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### 🎨 Estetica e vincoli
 
-In OAM: [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### Decisioni dell'utente da non ridiscutere
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ## 🪟 Vista divisa degli editor dell'aspetto (dock)
 
@@ -96,15 +96,15 @@ Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### ⚠️ Trappole
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### 🎨 Estetica e vincoli
 
-In OAM: [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### Decisioni dell'utente da non ridiscutere
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ## 🏷️ Il titolone: le due lingue sullo STESSO numero di righe
 
@@ -132,15 +132,15 @@ Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### ⚠️ Trappole
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### 🎨 Estetica e vincoli
 
-In OAM: [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### Decisioni dell'utente da non ridiscutere
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ## 🗒️ Glossario dei contenuti (nomi colloquiali)
 
@@ -160,15 +160,15 @@ Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### ⚠️ Trappole
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### 🎨 Estetica e vincoli
 
-In OAM: [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### Decisioni dell'utente da non ridiscutere
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ## ✒️ Convenzioni tipografiche dei dati (`dati.js`)
 
@@ -256,15 +256,15 @@ Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### ⚠️ Trappole
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### 🎨 Estetica e vincoli
 
-In OAM: [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### Decisioni dell'utente da non ridiscutere
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ## 🖼️ L'anteprima social (Open Graph)
 
@@ -296,12 +296,12 @@ Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### ⚠️ Trappole
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### 🎨 Estetica e vincoli
 
-In OAM: [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.
 
 ### Decisioni dell'utente da non ridiscutere
 
-In OAM: [`regole-di-progetto/arda/rules-01c.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-01c.md), [`regole-di-progetto/arda/rules-02b.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02b.md), [`regole-di-progetto/arda/rules-02d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-02d.md), [`regole-di-progetto/arda/rules-03.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03.md), [`regole-di-progetto/arda/rules-03d.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-03d.md), [`regole-di-progetto/arda/rules-04.md`](https://one-ai-memory.roccobot-b90.workers.dev/memory/regole-di-progetto/arda/rules-04.md).
+Archiviata in `archive/projects/Arda/Rules.md` di `Roccobot/tools`.

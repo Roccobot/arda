@@ -1,12 +1,9 @@
 # AGENTS.md: le regole di `Roccobot/arda`
 
 > **Cos'è questo file.** Quello che ogni agente legge all'avvio in questo repo: Codex lo legge
-> da sé, Claude Code lo importa da `CLAUDE.md`. Contiene due blocchi: il
-> **nucleo universale**, copiato da `rules/Core.md` di `Roccobot/tools` e da modificare solo là,
-> e il **nucleo del repo**, cioè le sue regole in una riga col rimando a `Rules.md`, che ne dà il
-> testo completo e il perché.
-> ⚠️ **`Rules.md` non si carica da sé, su nessuna piattaforma** (dal 2026-10-10): si legge per
-> intero prima di lavorare su una cosa di cui parla, e le righe qui sotto dicono in quale sezione.
+> da sé, Claude Code lo importa da `CLAUDE.md`. Il blocco fra `core:begin` e `core:end` è il
+> nucleo universale, copiato da `rules/Core.md` di `Roccobot/tools`; sotto c'è la parte di questo
+> repo.
 
 <!-- core:begin (generated from rules/Core.md: edit there, never here) -->
 
@@ -89,78 +86,19 @@ Un file più specifico vince **dove parla**, e il suo silenzio non è una deroga
 
 ## 🧭 Il nucleo di `arda`
 
-- **Che cos'è**: 'I Grandi di Arda', la classifica bilingue (italiano primario, inglese) dei
-  personaggi del Legendarium, pubblicata da Pages su <https://roccobot.github.io/arda/>. 'Arda
-  Top', 'I Grandi di Arda' e 'Arda' sono sinonimi e nessuno si corregge; 'Grimorio' è
-  terminologia morta (`Rules.md` § '🏷️ Come si chiama questo progetto').
-- **Ramo principale `main`**, che riceve anche i **salvataggi admin**: l'editor committa
-  `dati.js` via Worker. Un salvataggio arrivato a lavoro iniziato è la base, e le proprie
-  modifiche si riapplicano sopra **per nome**, mai per indice, ripartendo dal suo numero di
-  versione (regole dell'hub, § '🌿 Branch, allineamento e push').
-- **Si modificano `index.src.html` e `admin.src.js`**: `index.html`, `app.js` e `admin.js` li
-  genera l'Action `arda-minify.yml`, e una modifica fatta lì la cancella il build dopo; l'area
-  admin si prova sulla pagina generata (`Rules.md` § '⚠️⚠️⚠️ SI MODIFICANO `index.src.html` E
-  `admin.src.js`: `index.html` E `admin.js` SONO GENERATI').
-- **Versione SlimVer, fonte unica `var datiVersion` in testa a `dati.js`**: il badge in
-  `index.src.html` è solo il ripiego se `dati.js` non carica, e il bump tocca i due file. Niente
-  prefisso `r`, mai un secondo numero 'vivo' altrove. I salvataggi admin bumpano di +0,01 (anche
-  quelli dei micro-aggiustamenti delle icone); colori e flag della Console no
-  (`Rules.md` § '🔢 Versione del sito').
-- **Verifica di pubblicazione**: `datiVersion` su <https://roccobot.github.io/arda/dati.js>,
-  letto con `Cache-Control: no-cache` (`Rules.md` § '🔢 Versione del sito').
-- **Gate W3C a ogni funzionalità o release maggiore** (non ai ritocchi), prima della PR: Nu Html Checker a 0 errori e 0
-  warning sulle pagine modificate, e le regole iniettate via JS non tornano nel CSS statico
-  (`Rules.md` § '⚠️ Gate W3C').
-- **Non derogabili in questo repo**: parola d'ordine admin validata solo dal Worker e `GITHUB_PAT`
-  solo suo secret (`Rules.md` § '🔐 Admin e segreti'); `innerHTML` a zero, col testo composto da
-  `nodo`, `htmlCostante` o `nodiRistretti` secondo la provenienza (`Rules.md` § '🧩 `innerHTML`:
-  non ne resta NESSUNO'); `res/`, `favicon.png` e le immagini del visualizzatore non si toccano,
-  e la quantizzazione a palette è vietata (`Rules.md` § '🗜️ Ottimizzazione immagini'); l'AA WCAG
-  è un vincolo permanente, e i valori tarati sulla soglia non si alzano senza rimisurare.
-- **Fonti alla lettera**: ogni dato di una voce si conferma con una ricerca di stringa sulle fonti
-  elencate in `rules/JRRT.md`, prima la forma esatta e poi quella senza diacritici; ogni audit
-  controlla anche la resa STI dei nomi propri. Le posizioni delle voci nuove si riferiscono con
-  tutte le categorie attive (`Rules.md` § '📚 Nuovi personaggi e canone').
-- **Le scelte editoriali che divergono dal canone pubblicato vincono su `rules/JRRT.md`**:
-  Orodreth figlio di Angrod, Celeborn senza `Teleporno`, 'La nuova ombra' esclusa, la genealogia
-  di Indis da NoME, gli apocrifi flaggati nei dati. Un audit che le segnala sbaglia
-  (`Rules.md` § '⚠️ Esiti degli audit: cose che un audit futuro segnalerà DI NUOVO a torto').
-- **Convenzioni del dataset**: una voce JSON per riga; ogni cosa nel suo campo (Nomi, Titoli,
-  Genitori), senza ripeterla nella Info; a nome identico nelle due lingue si compilano comunque
-  i due campi; 'nella Terra di Mezzo' con l'articolo; la parola 'Apocrifo' solo nell'etichetta
-  dell'interruttore (`Rules.md` § '✒️ Convenzioni tipografiche dei dati (`dati.js`)').
-- **Ogni sezione ha le sue 'Decisioni dell'utente da non ridiscutere'**: si leggono prima di
-  proporre una modifica, e non si riaprono.
-- **Trappole che hanno già fatto danni**:
-  - omonimi in classifica: nome -> voce passa da `orderByNames`, mai da `find()`, che ha
-    collassato gli omonimi in un salvataggio (`Rules.md` § '🗃️ Struttura dati');
-  - i valori a scelta delle manopole vivono in `FX_SEL`, sopra i default: in `FX_KNOBS` hanno
-    lasciato la classifica **vuota** in produzione (`Rules.md` § '✨ Feature flag dell'aspetto
-    (la Console)');
-  - una scheda admin già aperta riscrive tutte le voci come le ha in memoria: dopo una bonifica
-    del dataset si ricarica l'editor prima di salvare (`Rules.md` § '🧹 Il campo paese è uscito
-    dal dataset');
-  - `tipoClass` può mandare la stessa voce in due famiglie nelle due lingue: si verifica
-    `familyOf` in entrambe (`Rules.md` § '🎨 Colore card (sistema cardcolor)');
-  - il service worker non ha cache, ed è voluto: una cache servirebbe la classifica vecchia con
-    tutte le spie verdi (`Rules.md` § '📲 App installabile (PWA)').
-- **Codice spento, non morto**: gli interruttori di `FEATURES`, i nomi CSS delle Classi e la
-  macchina del riordino restano apposta (`Rules.md` § '🚩 Feature flag (elementi disattivati, ma
-  non rimossi)').
-- **I font reali nell'ambiente di prova**: basta servire la pagina via HTTP, e fa fede
-  `document.fonts.size` (`Rules.md` § '🔬 Misure tipografiche: servire i font REALI ai test');
-  il contrasto sulle card si misura sui pixel (`Rules.md` § '🎨 Colore card (sistema cardcolor)').
-- ⚠️⚠️ **Il nucleo del funzionamento è lo stesso di 'I Grandi di Terramare'** (regola dell'utente):
-  cambiano lore e design, e una modifica al funzionamento di base si porta sull'altro sito nello
-  stesso giro; le divergenze si dichiarano (`Rules.md` § '🪞 Il nucleo del funzionamento è lo stesso
-  del sito gemello').
-- **La lista si disegna a tratti** (dalla `15.85`): dodici card all'avvio, altre dodici scorrendo,
-  e la lista intera col salto in fondo, `Cmd`/`Ctrl`+`F`, `?d=full`, il riordino e l'area admin; un
-  banco che misura tutta la lista si lancia con `?d=full` (`Rules.md` § '↕️ Anti-jitter al cambio
-  lingua').
-- **Diverse funzioni sono nate insieme a 'I Grandi di Terramare'** e ne condividono codice o
-  testo (il titolone, il messaggio del salvataggio dell'ordine): si cambiano sui due siti insieme,
-  e i banchi comuni vivono nell'hub.
-- **Pesante, quindi da concordare prima**: il flusso dati (`dati.js` e il Worker, con le regole
-  in `worker/`) e le ricerche sulle fonti ampie o sistematiche. Dopo un merge che tocca sito e
-  Worker, prima di salvare dalla Console si aspetta la spia `rev`.
+- ⚠️ **Sito concluso**: non si aggiungono funzioni né contenuti; si interviene solo per correggere
+  errori, con una modifica minima, e per questo si legge prima il backup delle regole in `tools`
+  (`archive/projects/Arda/Rules.md`). Le regole non vivono più in OAM.
+- **Che cos'è**: 'I Grandi di Arda' (anche 'Arda Top' o 'Arda'), la classifica bilingue dei personaggi del Legendarium di Tolkien, pubblicata da Pages su <https://roccobot.github.io/arda/>; ramo
+  principale `main`. Il motore è lo stesso di 'I Grandi di Terramare' (`Roccobot/earthsea`): un
+  errore del funzionamento comune si corregge nei due siti. `Rules.md` elenca solo i titoli delle
+  sezioni archiviate.
+- **Si modificano i sorgenti** `index.src.html` e `admin.src.js`: `index.html`, `app.js` e
+  `admin.js` li genera l'Action `arda-minify.yml`.
+- **Nessun segreto nel client**: la parola d'ordine admin e il `GITHUB_PAT` vivono solo come secret
+  del Worker di amministrazione (`worker/`), che ha le sue regole in
+  `archive/projects/Arda/Worker-rules.md` di `tools`.
+- **Fatti e versione**: i fatti si verificano sul canone archiviato in `archive/canons/JRRT.md`
+  di `tools`, e le scelte editoriali del backup vincono sul canone; la versione è `var datiVersion`
+  in testa a `dati.js`, col badge di `index.src.html` allineato, e la pubblicazione si verifica su
+  `https://roccobot.github.io/arda/dati.js` con `Cache-Control: no-cache`.
