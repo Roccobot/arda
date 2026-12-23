@@ -311,7 +311,7 @@ export default {
     // `gem` è la chiave della traduzione, opzionale: un `false` lì significa solo che
     // l'action `translate` risponderà `no-gemini-key`, non che l'admin sia rotto.
     if (request.method !== 'POST') {
-      return json({ ok: false, error: 'method', rev: 18, rl: !!env.RL_DO,
+      return json({ ok: false, error: 'method', rev: 19, rl: !!env.RL_DO,
         pw: !!(env.ADMIN_PASSWORD && String(env.ADMIN_PASSWORD).length),
         pat: !!(env.GITHUB_PAT && String(env.GITHUB_PAT).length),
         gem: !!(env.GEMINI_API_KEY && String(env.GEMINI_API_KEY).length) }, 405, ch);
@@ -356,12 +356,34 @@ export default {
       return json({ ok: false, error: 'auth' }, 401, ch);
     }
 
-    // Solo verifica password (sblocco UI).
-    if (body.action === 'auth') return json({ ok: true }, 200, ch);
+    const ghHeaders = {
+      'Authorization': 'token ' + env.GITHUB_PAT,
+      'Accept': 'application/vnd.github.v3+json',
+      'User-Agent': 'arda-admin-proxy',
+    };
+
+    // Verifica password (sblocco UI), con lo SHA corrente di dati.js: la pagina sa subito se
+    // i suoi dati sono vecchi, prima che qualcuno scriva testi che il commit rifiuterebbe.
+    // Lo SHA è un di più: se GitHub non risponde, lo sblocco vale lo stesso.
+    if (body.action === 'auth') {
+      let sha;
+      try {
+        const get = await fetchT(GH_API + '?_=' + Date.now(), { headers: ghHeaders });
+        if (get.ok) sha = (await get.json()).sha;
+      } catch (e) {}
+      return json({ ok: true, sha: sha }, 200, ch);
+    }
 
     // Commit dell'array dati.
     if (body.action === 'commit') {
       if (!Array.isArray(body.dati)) return json({ ok: false, error: 'no-dati' }, 400, ch);
+      // Lo SHA del dati.js da cui la pagina è partita è OBBLIGATORIO: il client manda sempre
+      // l'elenco intero, quindi una pagina coi dati vecchi riscriverebbe quelli nuovi senza un
+      // errore. Chi non lo dichiara è una pagina aperta prima di questo controllo: il messaggio
+      // è per chi la usa, perché quella pagina mostra l'errore così com'è.
+      if (typeof body.baseSha !== 'string' || !body.baseSha) {
+        return json({ ok: false, error: 'pagina vecchia: ricaricala e riprova' }, 409, ch);
+      }
       // Soglie di sanità: mai riscrivere il file con un payload implausibile.
       if (body.dati.length < DATI_MIN || body.dati.length > DATI_MAX) {
         return json({ ok: false, error: 'dati-size (' + body.dati.length + ' voci)' }, 400, ch);
@@ -385,17 +407,13 @@ export default {
       // con un 500 di sistema PRIVO di header CORS → il browser lo blocca e
       // mostra il generico "Failed to fetch", mascherando l'errore reale.
       try {
-        const ghHeaders = {
-          'Authorization': 'token ' + env.GITHUB_PAT,
-          'Accept': 'application/vnd.github.v3+json',
-          'User-Agent': 'arda-admin-proxy',
-        };
         if (!env.GITHUB_PAT) return json({ ok: false, error: 'no-github-pat' }, 500, ch);
         // Cap sul messaggio di commit (input libero dal client).
         const msg = String(body.message || 'admin: aggiorna').slice(0, MSG_MAX);
-        // Read-modify-write con UN retry sul conflitto SHA (409): se un altro
-        // salvataggio si è infilato tra il GET e il PUT, si riprende uno SHA
-        // fresco e si ritenta una volta sola.
+        // Read-modify-write con UN retry sul 409 di GitHub, che arriva anche quando
+        // un altro commit del repo si infila tra il GET e il PUT senza toccare dati.js.
+        // Se invece ha toccato dati.js, la seconda lettura trova uno SHA diverso dalla
+        // base e risponde `stale`.
         let newVersion = null;
         for (let attempt = 0; attempt < 2; attempt++) {
           // SHA sempre fresco (evita il bug del secondo salvataggio consecutivo):
@@ -408,6 +426,9 @@ export default {
           if (!fd || typeof fd.sha !== 'string') {
             return json({ ok: false, error: 'gh-no-sha (path errato?)' }, 502, ch);
           }
+          // Il file è cambiato dopo che la pagina l'ha letto: non si scrive niente. Si
+          // confronta lo SHA e non la versione, che i salvataggi con keepVersion non alzano.
+          if (fd.sha !== body.baseSha) return json({ ok: false, error: 'stale' }, 409, ch);
           // Si legge il vecchio contenuto solo per ricavare la versione corrente
           // (`var datiVersion`) e incrementarne la patch; i dati invece si
           // riscrivono interi dall'array ricevuto. Lo SHA del GET rende il
@@ -438,7 +459,12 @@ export default {
               sha: fd.sha,
             }),
           });
-          if (put.ok) return json({ ok: true, version: newVersion }, 200, ch);
+          if (put.ok) {
+            // Lo SHA nuovo torna alla pagina, che lo usa come base del salvataggio dopo.
+            let sha;
+            try { sha = (await put.json()).content.sha; } catch (e) {}
+            return json({ ok: true, version: newVersion, sha: sha }, 200, ch);
+          }
           if (put.status === 409 && attempt === 0) continue; // SHA scaduto: retry con SHA fresco
           // Dettaglio nei log del Worker, messaggio SINTETICO al client (mai
           // rilanciare testuale la risposta interna di GitHub).
