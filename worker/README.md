@@ -62,7 +62,7 @@ nell'editor admin). Comunicalo e lo cablo nel codice.
 
 A ogni commit dell'editor admin il Worker legge `var datiVersion` da `dati.js`,
 applica l'incremento **minore** e la riscrive in testa al file, restituendola
-nella risposta (`{"ok":true,"version":"x.xx"}`); il sito aggiorna il badge senza
+nella risposta (`{"ok":true,"version":"x.xx","sha":"..."}`); il sito aggiorna il badge senza
 reload. Il Worker è **bi-formato**: sul nuovo schema `x.xx` fa **+0.01** (con
 riporto, es. 1.99 → 2.00), sul vecchio SemVer `x.y.z` fa **+0.0.1**. La versione
 è quindi un contatore di revisioni dei contenuti: gli incrementi maggiori
@@ -79,6 +79,21 @@ riporto, es. 1.99 → 2.00), sul vecchio SemVer `x.y.z` fa **+0.0.1**. La versio
 > cui il nuovo Worker non fosse ancora attivo, l'auto-bump non parte ma il sito
 > mostra comunque la versione dal fallback nel badge.
 
+## Da quale file parte un salvataggio
+
+Il sito manda sempre l'elenco intero delle voci, quindi una pagina coi dati vecchi (una scheda
+rimasta aperta, o una pagina ricaricata mentre la cache dà ancora il file di prima) cancellerebbe il
+salvataggio precedente senza un errore. Per questo ogni `commit` dichiara in **`baseSha`** lo SHA del
+`dati.js` da cui la pagina è partita, e il Worker scrive solo se è quello del file nel repo.
+
+- Se il file è cambiato risponde `409` con `stale`, e la pagina dice di copiare i testi non salvati e
+  di ricaricare. Senza `baseSha` risponde `409` con un messaggio leggibile, perché quella è una
+  pagina aperta prima di questo controllo e mostra l'errore così com'è.
+- Si confronta lo SHA e non la versione, perché i salvataggi di ordine, colori ed effetti
+  (`keepVersion`) non la alzano.
+- `auth` e `commit` restituiscono lo **`sha`** corrente: dal primo la pagina sa allo sblocco se i suoi
+  dati sono vecchi, dal secondo prende la base del salvataggio dopo.
+
 ## Test rapido
 
 ```bash
@@ -92,7 +107,7 @@ curl -s -X POST https://arda-admin-proxy.<sub>.workers.dev \
 curl -s -X POST https://arda-admin-proxy.<sub>.workers.dev \
   -H 'Content-Type: application/json' \
   -d '{"action":"auth","password":"LA-TUA-PAROLA"}'
-# atteso: {"ok":true}
+# atteso: {"ok":true,"sha":"..."}
 ```
 
 ## Rotazione / revoca

@@ -178,6 +178,11 @@ function showFieldGapModal(charName, fieldLabel, lang) {
   });
 }
 
+// Chiudere la scheda, ricaricare o uscire dal sito con testi non salvati nell'editor chiede
+// conferma. Indietro dentro la pagina passa invece dal tasto dell'editor (vedi `backToClose`).
+window.addEventListener('beforeunload', function(e){
+  if (document.querySelector('.admin-overlay .admin-modified')) { e.preventDefault(); e.returnValue = true; }
+});
 function showAdminEditor() {
   // Guardia singleton: mai due editor sovrapposti (gli id dei campi sono
   // per-indice: un secondo overlay li duplicherebbe e il salvataggio
@@ -213,11 +218,6 @@ function showAdminEditor() {
     { it:'citazione',   en:'citazione_en',   li:'Citazione IT',   le:'Citazione EN', ta:3 },
     { it:'fonte',       en:'fonte_en',       li:'Fonte IT',       le:'Fonte EN' },
   ];
-  const originals = dati.map(p => {
-    const s = { nome: p.nome || '' };
-    BILINGUAL.forEach(({ it, en }) => { s[it] = p[it] || ''; s[en] = p[en] || ''; });
-    return s;
-  });
   const saveBtn = document.createElement('button');
   saveBtn.className = 'admin-btn admin-btn-save';
   saveBtn.textContent = 'Salva';
@@ -292,12 +292,19 @@ function showAdminEditor() {
       if (apoChkEl) { if (apoChkEl.checked) p.apocrifo = (typeof p.apocrifo === 'string' ? p.apocrifo : true); else delete p.apocrifo; }
     });
     saveBtn.textContent = 'Salvataggio...';
+    const before = dati.slice(), server = DATI_SERVER_ORDER;
     const res = await doCommit('admin: modifica testi personaggi', next);
     if (res.ok) {
       // Solo ora applichiamo le modifiche all'array globale (in place, così i
       // riferimenti esistenti restano validi).
       dati.length = 0;
       next.forEach(function(p){ dati.push(p); });
+      // Un ordine tenuto come bozza locale è un elenco di nomi: ci si scrivono i nomi nuovi.
+      // ⚠️ L'ordine è quello della bozza, non di questa pagina: può averla scritta un'altra scheda.
+      const draft = draftNames();
+      if (draft) saveLocalDraft(orderByNames(server, draft).map(d => next[before.indexOf(d)]));
+      // Salvati: finché l'editor si chiude, uscire non deve chiedere conferma.
+      overlay.querySelectorAll('.admin-modified').forEach(w => w.classList.remove('admin-modified'));
       saveBtn.textContent = 'Salvato ✓';
       setTimeout(() => { overlay.remove(); document.documentElement.classList.remove('admin-open'); renderList(); }, 700);
     } else {
